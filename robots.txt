@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://marcuscarvalho1322.github.io/rap/sitemap.xml

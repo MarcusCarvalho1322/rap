@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RAP">
+  <rect width="64" height="64" rx="14" fill="#070707"/>
+  <path d="M32 8 54 22 48 50H16L10 22 32 8Z" fill="none" stroke="#B87333" stroke-width="3"/>
+  <circle cx="32" cy="32" r="7" fill="#D4AF37"/>
+  <text x="32" y="57" text-anchor="middle" fill="#B87333" font-family="Georgia,serif" font-size="9" font-weight="700">RAP</text>
+</svg>
