@@ -294,6 +294,10 @@ td .t-bronze{color:var(--bronze)}
 /* ── hero / final ── */
 .hero-bg{position:absolute;inset:0;z-index:0}
 .hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.3) contrast(1.08) brightness(.52)}
+.hero-bg video{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  filter:brightness(.62) saturate(1.08) contrast(1.02);
+}
 .hero-bg::after{content:"";position:absolute;inset:0;background:
   radial-gradient(ellipse 90% 70% at 25% 45%, rgba(201,162,75,.14), transparent 55%),
   linear-gradient(90deg,rgba(6,5,4,.88) 0%,rgba(6,5,4,.45) 55%,rgba(6,5,4,.75) 100%),
@@ -422,7 +426,12 @@ td .t-bronze{color:var(--bronze)}
 
 <!-- ══════════ 01 · CAPA ══════════ -->
 <section class="slide" id="s01">
-  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=2000&auto=format&fit=crop" alt=""><div class="mesh"></div></div>
+  <div class="hero-bg">
+    <video id="logoVideo" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=2000&auto=format&fit=crop" aria-hidden="true">
+      <source src="logo-video.mp4" type="video/mp4">
+    </video>
+    <div class="mesh"></div>
+  </div>
   <div class="inner">
     <div class="kicker" data-reveal><span class="num">01 — Estudo de mercado</span> Saúde estética · Território &amp; concorrência</div>
     <h1 class="display" data-reveal style="--i:1">Feira de<br>Santana <em>em dados.</em></h1>
@@ -1078,6 +1087,21 @@ td .t-bronze{color:var(--bronze)}
 (function(){
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ── vídeo da capa: loop lento (0.5x) ── */
+  var logoVideo = document.getElementById("logoVideo");
+  if (logoVideo) {
+    var setSlow = function(){ try { logoVideo.playbackRate = 0.5; } catch(e){} };
+    logoVideo.addEventListener("loadedmetadata", setSlow);
+    logoVideo.addEventListener("ratechange", setSlow);
+    setSlow();
+    if (reduced) {
+      logoVideo.pause();
+    } else {
+      var pv = logoVideo.play();
+      if (pv && pv.catch) pv.catch(function(){});
+    }
+  }
 
   /* ── build map: Bahia ── */
   var MAP = {"path": "M 764.5 30.0 L 752.3 33.9 L 735.0 39.6 L 732.2 50.4 L 709.8 54.1 L 711.7 63.4 L 701.1 73.5 L 698.4 74.0 L 685.6 78.3 L 677.6 74.3 L 671.0 75.9 L 662.5 101.2 L 656.3 99.0 L 635.3 110.3 L 626.0 107.3 L 620.7 107.0 L 630.6 84.8 L 615.2 75.7 L 612.1 64.9 L 601.1 55.3 L 586.4 50.0 L 585.3 43.4 L 568.5 46.1 L 560.4 43.7 L 558.0 43.7 L 555.0 49.5 L 541.3 63.8 L 523.1 70.0 L 522.2 76.4 L 509.8 89.5 L 503.7 92.6 L 487.9 90.9 L 471.9 93.1 L 462.7 96.0 L 444.7 111.3 L 433.5 113.2 L 424.6 115.7 L 416.4 122.0 L 397.9 112.6 L 397.2 105.6 L 386.9 102.9 L 385.4 103.1 L 370.7 103.2 L 363.9 104.9 L 348.3 91.7 L 337.8 95.3 L 331.2 99.0 L 313.2 107.7 L 312.8 108.1 L 306.3 115.9 L 313.0 134.2 L 326.5 141.2 L 320.8 147.7 L 322.4 159.7 L 315.6 161.0 L 307.7 180.6 L 299.6 188.4 L 292.0 190.5 L 282.5 205.2 L 274.1 209.8 L 255.9 201.8 L 240.0 210.4 L 232.1 208.4 L 222.8 213.6 L 223.0 219.7 L 202.9 230.6 L 194.7 233.5 L 180.7 226.7 L 164.0 225.2 L 146.8 210.0 L 143.4 198.3 L 148.7 192.8 L 139.0 180.5 L 132.3 173.2 L 127.6 163.9 L 115.3 168.0 L 117.8 176.8 L 107.7 182.4 L 105.4 193.8 L 74.1 207.9 L 66.1 223.3 L 60.5 224.3 L 59.8 234.8 L 52.3 235.2 L 30.7 263.2 L 30.0 272.3 L 42.3 285.1 L 51.4 283.9 L 75.6 292.4 L 78.8 294.0 L 72.4 294.0 L 50.2 294.6 L 55.7 299.3 L 48.5 304.7 L 52.7 310.2 L 48.2 314.5 L 55.2 321.2 L 47.4 330.4 L 49.2 334.8 L 49.2 356.3 L 57.5 358.6 L 59.9 369.7 L 66.9 369.5 L 66.9 369.5 L 56.8 375.6 L 58.3 391.8 L 53.6 408.2 L 75.6 405.0 L 56.6 417.5 L 53.7 433.7 L 57.3 439.2 L 76.6 434.1 L 80.1 437.4 L 61.8 449.5 L 65.8 452.0 L 61.9 461.7 L 70.5 463.8 L 63.1 472.8 L 60.2 493.3 L 65.5 498.7 L 63.9 502.1 L 68.3 511.3 L 81.0 517.7 L 96.6 528.3 L 87.1 536.2 L 88.2 554.1 L 84.9 555.3 L 84.5 556.0 L 83.1 573.0 L 83.3 572.9 L 90.5 580.7 L 79.2 606.4 L 90.0 596.9 L 113.6 594.0 L 126.2 584.9 L 157.9 569.4 L 168.1 561.7 L 179.3 562.5 L 184.9 556.2 L 201.6 549.3 L 206.1 540.7 L 215.4 537.9 L 234.2 526.8 L 249.0 522.0 L 260.8 519.6 L 286.4 522.2 L 294.1 521.4 L 313.1 527.0 L 309.5 531.1 L 303.1 546.1 L 302.9 553.8 L 320.4 559.2 L 338.8 567.8 L 338.9 567.8 L 343.3 565.7 L 361.3 555.3 L 375.1 553.7 L 399.2 558.6 L 406.0 563.5 L 431.9 578.5 L 442.4 582.2 L 446.1 584.9 L 466.6 593.4 L 467.9 594.4 L 477.3 591.0 L 490.0 598.3 L 499.7 598.7 L 514.3 592.4 L 515.1 592.3 L 519.4 595.5 L 550.4 618.9 L 559.8 626.0 L 560.0 626.1 L 562.0 638.4 L 563.2 647.4 L 582.4 649.9 L 615.6 639.2 L 620.6 644.9 L 627.4 640.9 L 633.1 646.2 L 645.9 652.1 L 653.0 649.0 L 655.5 652.8 L 674.9 652.6 L 685.9 661.5 L 698.4 669.6 L 707.6 669.5 L 713.5 679.2 L 707.3 693.9 L 697.1 699.3 L 687.6 708.0 L 682.8 719.2 L 670.8 718.7 L 666.9 727.7 L 667.6 729.2 L 670.2 746.8 L 658.0 745.8 L 657.3 746.6 L 654.7 745.6 L 648.7 745.6 L 639.9 768.1 L 643.0 779.6 L 637.2 785.8 L 645.9 793.7 L 649.6 797.2 L 656.6 807.6 L 663.8 808.1 L 674.4 818.3 L 676.1 818.3 L 677.3 832.0 L 676.2 839.4 L 676.4 839.5 L 707.9 856.4 L 732.8 870.0 L 736.1 861.0 L 750.8 840.9 L 774.6 826.3 L 786.8 814.0 L 781.3 793.5 L 779.2 769.1 L 788.9 746.0 L 786.4 734.8 L 790.3 729.4 L 794.5 706.9 L 800.0 699.1 L 799.7 690.5 L 806.1 677.4 L 815.9 656.5 L 811.7 649.4 L 807.5 640.7 L 803.6 616.7 L 801.2 591.0 L 798.1 565.0 L 794.5 561.9 L 797.4 542.1 L 799.0 533.8 L 802.0 516.5 L 808.1 489.9 L 805.8 486.9 L 804.1 484.9 L 803.7 484.3 L 802.0 473.5 L 804.1 469.7 L 812.0 467.0 L 807.7 458.9 L 811.8 451.6 L 805.9 445.5 L 809.1 430.4 L 821.5 423.8 L 837.2 413.4 L 843.1 413.1 L 855.0 413.3 L 871.8 404.4 L 874.2 401.8 L 899.7 377.5 L 913.7 361.3 L 926.3 346.7 L 934.9 334.7 L 952.5 304.0 L 970.0 278.4 L 967.3 279.8 L 945.8 287.8 L 940.3 284.9 L 936.2 289.2 L 923.2 285.2 L 919.8 281.8 L 904.6 270.3 L 903.4 269.9 L 904.7 257.5 L 898.0 256.0 L 892.0 242.6 L 884.4 235.5 L 881.4 234.5 L 878.5 223.3 L 881.9 215.6 L 888.0 216.2 L 898.5 214.8 L 905.6 219.6 L 922.2 213.7 L 922.6 206.2 L 921.6 199.0 L 918.3 192.7 L 929.0 183.7 L 926.4 179.4 L 926.7 171.5 L 925.8 167.0 L 923.0 164.2 L 924.1 157.5 L 912.8 147.7 L 902.5 146.5 L 896.6 119.2 L 902.5 113.0 L 894.9 106.7 L 881.9 104.6 L 880.9 99.1 L 878.6 97.1 L 870.9 81.6 L 869.8 68.0 L 861.7 72.0 L 850.4 65.4 L 854.9 57.3 L 844.7 54.3 L 840.6 65.2 L 832.1 61.9 L 830.8 57.0 L 815.6 50.3 L 805.7 52.1 L 794.3 45.8 L 777.6 44.0 L 773.1 33.1 L 764.5 30.0 Z", "cities": {"Feira de Santana": {"x": 804.2, "y": 349.1}, "Salvador": {"x": 850.1, "y": 412.0}, "Camaçari": {"x": 869.8, "y": 386.1}, "Alagoinhas": {"x": 860.1, "y": 337.9}, "Santo Antônio de Jesus": {"x": 774.2, "y": 409.5}, "Serrinha": {"x": 800.1, "y": 297.4}, "Cruz das Almas": {"x": 790.5, "y": 383.7}, "Cachoeira": {"x": 805.4, "y": 379.2}, "Itaberaba": {"x": 667.6, "y": 371.5}, "Conceição do Coité": {"x": 772.0, "y": 288.8}, "Ipirá": {"x": 725.7, "y": 339.8}, "São Gonçalo dos Campos": {"x": 804.2, "y": 363.4}, "Conceição do Jacuípe": {"x": 824.8, "y": 354.3}, "Candeias": {"x": 846.6, "y": 383.5}, "Riachão do Jacuípe": {"x": 761.9, "y": 309.9}, "Entre Rios": {"x": 894.3, "y": 321.3}, "Santo Amaro": {"x": 831.9, "y": 373.2}, "Coração de Maria": {"x": 826.3, "y": 346.2}, "Amélia Rodrigues": {"x": 825.4, "y": 361.3}}};
