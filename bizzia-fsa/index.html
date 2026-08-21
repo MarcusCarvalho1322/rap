@@ -38,7 +38,7 @@ html,body{background:var(--bg)}
 body{
   font-family:var(--sans);
   color:var(--ink);
-  font-size:16px;
+  font-size:18px;
   line-height:1.55;
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
@@ -68,8 +68,8 @@ img{max-width:100%;display:block}
 .topbar .brand{display:flex;align-items:center;gap:12px}
 .topbar .brand img{height:30px;width:auto;filter:drop-shadow(0 0 14px rgba(201,162,75,.25))}
 .topbar .brand .divider{width:1px;height:22px;background:var(--line)}
-.topbar .brand .wordmark{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.topbar .meta{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);font-weight:400}
+.topbar .brand .wordmark{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.topbar .meta{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);font-weight:400}
 .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:70;background:transparent}
 .progress .fill{height:100%;width:0%;background:linear-gradient(90deg,var(--bronze),var(--gold),var(--gold-bright));box-shadow:0 0 12px rgba(201,162,75,.6)}
 .bottombar{
@@ -80,7 +80,7 @@ img{max-width:100%;display:block}
   pointer-events:none;
 }
 .bottombar .navgroup{display:flex;align-items:center;gap:14px;pointer-events:auto}
-.bottombar .counter{font-size:12px;letter-spacing:.24em;color:var(--muted);font-variant-numeric:tabular-nums}
+.bottombar .counter{font-size:13.5px;letter-spacing:.24em;color:var(--muted);font-variant-numeric:tabular-nums}
 .bottombar .counter b{color:var(--gold);font-weight:600}
 .navbtn{
   width:38px;height:38px;border:1px solid var(--line);border-radius:50%;
@@ -92,8 +92,8 @@ img{max-width:100%;display:block}
 .legend{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 .chip{
   display:inline-flex;align-items:center;gap:6px;
-  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
-  color:var(--muted);border:1px solid var(--line-soft);border-radius:99px;padding:5px 11px;
+  font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  color:var(--muted);border:1px solid var(--line-soft);border-radius:99px;padding:6px 13px;
   background:rgba(13,10,7,.55);
 }
 .chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.85}
@@ -135,14 +135,14 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;color:var(--i
 .display em{font-style:italic;color:var(--gold-bright)}
 h2.title{font-size:clamp(30px,4.4vw,60px);margin-bottom:14px}
 h2.title em{font-style:italic;color:var(--gold-bright)}
-.lead{font-size:clamp(16px,1.35vw,19px);color:var(--ink-soft);max-width:56ch;font-weight:300}
+.lead{font-size:clamp(18px,1.45vw,21px);color:var(--ink-soft);max-width:56ch;font-weight:300}
 .muted{color:var(--muted)}
-.small{font-size:12.5px}
+.small{font-size:14px}
 .gold{color:var(--gold-bright)}
 .bold{font-weight:600}
 .rule{height:1px;background:var(--line);border:0;margin:26px 0}
 .src{
-  margin-top:26px;font-size:12px;line-height:1.6;color:var(--muted-2);
+  margin-top:26px;font-size:13.5px;line-height:1.65;color:var(--muted-2);
   letter-spacing:.04em;border-top:1px solid var(--line-soft);padding-top:14px;
 }
 .src b{color:var(--muted);font-weight:600}
@@ -161,8 +161,8 @@ h2.title em{font-style:italic;color:var(--gold-bright)}
   font-variant-numeric:tabular-nums;
 }
 .stat .val .unit{font-size:.42em;color:var(--gold);margin-left:2px}
-.stat .lab{margin-top:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.stat .sub{margin-top:6px;font-size:12.5px;color:var(--muted-2)}
+.stat .lab{margin-top:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.stat .sub{margin-top:6px;font-size:14px;color:var(--muted-2)}
 
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -174,7 +174,7 @@ h2.title em{font-style:italic;color:var(--gold-bright)}
 .card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at 80% -20%,var(--glow),transparent 70%);opacity:0;transition:opacity .5s;pointer-events:none}
 .card:hover::after{opacity:1}
 .card h3{font-size:clamp(20px,1.8vw,25px);margin:12px 0 8px}
-.card p{font-size:15px;color:var(--ink-soft);font-weight:300}
+.card p{font-size:17px;color:var(--ink-soft);font-weight:300}
 .card .idx{font-family:var(--serif);font-size:13px;color:var(--bronze);letter-spacing:.2em}
 .card .icon{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:17px}
 .card.warn{border-color:rgba(224,162,91,.4)}
@@ -186,23 +186,23 @@ h2.title em{font-style:italic;color:var(--gold-bright)}
   padding:17px 0;border-bottom:1px solid var(--line-soft);
 }
 .biglist .row:first-child{border-top:1px solid var(--line-soft)}
-.biglist .k{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.biglist .v{font-size:clamp(17px,1.6vw,21px);color:var(--ink);font-weight:300}
+.biglist .k{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.biglist .v{font-size:clamp(19px,1.7vw,23px);color:var(--ink);font-weight:300}
 .biglist .v b{color:var(--gold-bright);font-weight:600;font-family:var(--serif)}
 
 /* ── tabela ── */
 .tblwrap{margin-top:30px;border:1px solid var(--line);overflow:hidden}
-table{width:100%;border-collapse:collapse;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:17px}
 th{
-  text-align:left;padding:13px 16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  text-align:left;padding:15px 18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
   color:var(--gold);font-weight:600;border-bottom:1px solid var(--line);background:rgba(13,10,7,.7);
 }
-td{padding:13px 16px;border-bottom:1px solid var(--line-soft);color:var(--ink-soft);font-weight:300;vertical-align:top}
+td{padding:16px 18px;border-bottom:1px solid var(--line-soft);color:var(--ink-soft);font-weight:300;vertical-align:top}
 tr:last-child td{border-bottom:0}
 td b{color:var(--ink);font-weight:500}
 td .t-bronze{color:var(--bronze)}
-.t-pos{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-soft);border-radius:4px;padding:3px 8px;white-space:nowrap;display:inline-block}
-.t-neg{font-size:11.5px;color:var(--muted-2);font-style:italic}
+.t-pos{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-soft);border-radius:4px;padding:3px 9px;white-space:nowrap;display:inline-block}
+.t-neg{font-size:13px;color:var(--muted-2);font-style:italic}
 
 /* ── timeline ── */
 .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;position:relative}
@@ -211,7 +211,7 @@ td .t-bronze{color:var(--bronze)}
 .tl .dot{position:relative;z-index:2;width:15px;height:15px;border-radius:50%;border:2px solid var(--gold);background:var(--bg);box-shadow:0 0 14px var(--glow)}
 .tl.active .dot{background:var(--gold)}
 .tl .yr{font-family:var(--serif);font-size:clamp(22px,2.2vw,30px);color:var(--ink);margin:14px 0 6px}
-.tl .tx{font-size:14px;color:var(--muted);font-weight:300;line-height:1.5}
+.tl .tx{font-size:16px;color:var(--muted);font-weight:300;line-height:1.55}
 .tl .tx b{color:var(--ink-soft);font-weight:500}
 
 /* ── matriz ── */
@@ -221,7 +221,7 @@ td .t-bronze{color:var(--bronze)}
   background-size:12.5% 33.33%}
 .matrix .axis-x{position:absolute;left:8%;right:4%;top:50%;height:1px;background:var(--line)}
 .matrix .axis-y{position:absolute;top:8%;bottom:8%;left:50%;width:1px;background:var(--line)}
-.matrix .lab{position:absolute;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+.matrix .lab{position:absolute;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
 .matrix .lab.lb{left:6%;bottom:6%}
 .matrix .lab.lt{left:6%;top:6%}
 .matrix .lab.rb{right:4%;bottom:6%}
@@ -232,27 +232,27 @@ td .t-bronze{color:var(--bronze)}
 }
 .matrix .pt .p-dot{width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--glow)}
 .matrix .pt.small .p-dot{width:8px;height:8px;background:var(--bronze);box-shadow:0 0 8px rgba(138,90,30,.5)}
-.matrix .pt .p-name{font-size:12px;color:var(--ink-soft);font-weight:500;line-height:1.25}
-.matrix .pt .p-cat{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
+.matrix .pt .p-name{font-size:14px;color:var(--ink-soft);font-weight:500;line-height:1.25}
+.matrix .pt .p-cat{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
 
 /* ── quote ── */
 .quote-stage{max-width:1000px;margin:0 auto;text-align:center}
 .quote-stage .q-mark{font-family:var(--serif);font-size:clamp(60px,8vw,120px);line-height:.6;color:var(--bronze);opacity:.9;display:block;margin-bottom:28px}
 .quote-stage .q-text{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.4vw,46px);line-height:1.3;color:var(--ink)}
 .quote-stage .q-text em{color:var(--gold-bright);font-style:italic}
-.quote-stage .q-att{margin-top:26px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2)}
+.quote-stage .q-att{margin-top:26px;font-size:13.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2)}
 
 /* ── split com imagem ── */
 .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,60px);align-items:center}
 .split .media{position:relative;border:1px solid var(--line);overflow:hidden;min-height:320px}
 .split .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;filter:grayscale(.4) contrast(1.05) brightness(.75)}
 .split .media::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(6,5,4,.1),rgba(6,5,4,.55) 70%)}
-.split .media .m-cap{position:absolute;left:16px;bottom:14px;z-index:2;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.split .media .m-cap{position:absolute;left:16px;bottom:14px;z-index:2;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 
 /* ── flows / svg ── */
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:36px}
 .flow .node{
-  border:1px solid var(--line);background:var(--panel);padding:13px 20px;font-size:14px;font-weight:500;
+  border:1px solid var(--line);background:var(--panel);padding:14px 22px;font-size:16px;font-weight:500;
   color:var(--ink-soft);letter-spacing:.06em;position:relative;white-space:nowrap;
 }
 .flow .node.gold{border-color:rgba(201,162,75,.5);color:var(--gold-bright);box-shadow:0 0 22px var(--glow)}
@@ -265,7 +265,7 @@ td .t-bronze{color:var(--bronze)}
 .map-stage{position:relative;margin-top:10px}
 .map-stage svg{width:100%;height:auto;display:block}
 .map-stage .map-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px;justify-content:center}
-.map-stage .map-legend span{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.map-stage .map-legend span{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .map-stage .map-legend i{width:9px;height:9px;border-radius:50%;display:inline-block}
 @keyframes pulse{0%{opacity:.9;r:5}70%{opacity:.15;r:13}100%{opacity:0;r:16}}
 @keyframes pulseD{0%{transform:scale(1);opacity:1}100%{transform:scale(3.2);opacity:0}}
@@ -278,13 +278,13 @@ td .t-bronze{color:var(--bronze)}
 }
 .funil .f-step:first-child{border-top:1px solid var(--line)}
 .funil .f-step:last-child{border-bottom:1px solid var(--line)}
-.funil .f-step b{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink);display:block}
-.funil .f-step span{font-size:12.5px;color:var(--muted);display:block;margin-top:3px;font-weight:300}
+.funil .f-step b{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--ink);display:block}
+.funil .f-step span{font-size:14.5px;color:var(--muted);display:block;margin-top:3px;font-weight:300}
 .funil .f-step .f-idx{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:10.5px;letter-spacing:.14em;color:var(--bronze);display:none}
 
 /* ── coverage matrix (white space) ── */
 .cov{margin-top:34px;border:1px solid var(--line);overflow:hidden}
-.cov table{font-size:13.5px}
+.cov table{font-size:15.5px}
 .cov td, .cov th{text-align:center;padding:12px 10px}
 .cov td:first-child, .cov th:first-child{text-align:left}
 .cov .on{color:var(--gold-bright)}
@@ -307,12 +307,12 @@ td .t-bronze{color:var(--bronze)}
 }
 .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
 .badge{
-  border:1px solid rgba(201,162,75,.4);border-radius:99px;padding:9px 20px;
-  font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--ink-soft);
+  border:1px solid rgba(201,162,75,.4);border-radius:99px;padding:10px 22px;
+  font-size:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--ink-soft);
   background:rgba(13,10,7,.5);backdrop-filter:blur(6px);
 }
 .badge b{color:var(--gold-bright);font-weight:600}
-.cover-meta{display:flex;flex-wrap:wrap;gap:20px;margin-top:44px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2)}
+.cover-meta{display:flex;flex-wrap:wrap;gap:20px;margin-top:44px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2)}
 .cover-meta span{display:inline-flex;align-items:center;gap:8px}
 .cover-meta span::before{content:"";width:5px;height:5px;background:var(--gold);border-radius:50%}
 
@@ -323,8 +323,8 @@ td .t-bronze{color:var(--bronze)}
   display:flex;flex-direction:column;gap:2px;min-width:230px;flex:1;
 }
 .cat .c-title{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
-.cat .c-name{font-family:var(--serif);font-size:19px;color:var(--ink);margin-top:6px}
-.cat .c-sub{font-size:12.5px;color:var(--muted);margin-top:4px;font-weight:300;line-height:1.45}
+.cat .c-name{font-family:var(--serif);font-size:20px;color:var(--ink);margin-top:6px}
+.cat .c-sub{font-size:14.5px;color:var(--muted);margin-top:4px;font-weight:300;line-height:1.5}
 
 /* ── snapshot painel ── */
 .snap{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:38px}
@@ -333,26 +333,13 @@ td .t-bronze{color:var(--bronze)}
   position:relative;overflow:hidden;
 }
 .snap .sn::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,var(--gold),transparent 80%)}
-.snap .sn-tag{position:absolute;top:14px;right:16px;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.snap .sn-tag{position:absolute;top:14px;right:16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);border:1px solid var(--line);border-radius:4px;padding:3px 9px}
 .snap .sn-tag.an{color:var(--muted);border-style:dashed}
 .snap .sn-tag.hi{color:var(--muted);border-style:dashed}
 .snap h3{font-size:clamp(19px,1.7vw,24px);margin-bottom:10px;max-width:80%}
 .snap .sn-big{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3vw,42px);line-height:1.1;color:var(--ink);margin:8px 0 4px}
 .snap .sn-big em{color:var(--gold-bright);font-style:normal;font-size:.6em;display:block;letter-spacing:.14em;text-transform:uppercase;font-family:var(--sans);font-weight:500;margin-bottom:4px;color:var(--muted)}
-.snap p{font-size:14.5px;color:var(--ink-soft);font-weight:300}
-
-/* ── duas colunas dado vs indisponível ── */
-.duocol{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
-.duocol .col{border:1px solid var(--line);padding:26px}
-.duocol .col .col-h{display:flex;align-items:center;gap:10px;margin-bottom:18px}
-.duocol .col .col-h .sq{width:10px;height:10px;background:var(--gold);box-shadow:0 0 10px var(--glow)}
-.duocol .col.no .col-h .sq{background:transparent;border:1px dashed var(--muted-2);box-shadow:none}
-.duocol .col h3{font-size:clamp(19px,1.6vw,24px)}
-.duocol ul{list-style:none}
-.duocol li{position:relative;padding:9px 0 9px 22px;font-size:14.5px;color:var(--ink-soft);font-weight:300;border-bottom:1px solid var(--line-soft)}
-.duocol li:last-child{border-bottom:0}
-.duocol li::before{content:"";position:absolute;left:2px;top:17px;width:6px;height:6px;border-radius:50%;background:var(--bronze)}
-.duocol .col.no li::before{background:transparent;border:1px dashed var(--muted-2)}
+.snap p{font-size:18.5px;color:var(--ink-soft);font-weight:300}
 
 /* ── concentração radial (mapa densidade) ── */
 .conc{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;margin-top:20px}
@@ -388,16 +375,15 @@ td .t-bronze{color:var(--bronze)}
   .timeline::before{display:none}
   .conc{grid-template-columns:1fr}
   .keys{display:none}
-  .duocol{grid-template-columns:1fr}
 }
 @media (max-width:640px){
-  body{font-size:16px}
+  body{font-size:18px}
   .grid2,.grid3,.grid4,.catrow{grid-template-columns:1fr;display:grid}
   .cat{min-width:0}
   .slide{padding:96px 18px 88px}
   .biglist .row{grid-template-columns:1fr;gap:6px}
   .tblwrap{overflow-x:auto}
-  table{font-size:14px;min-width:640px}
+  table{font-size:16px;min-width:640px}
   .legend{display:none}
   .bottombar .keys{display:none}
   .topbar .meta{display:none}
@@ -407,7 +393,7 @@ td .t-bronze{color:var(--bronze)}
   .cover-meta{gap:12px}
   .funil .f-step{padding:13px 14px}
   .stat{padding:20px 18px}
-  .src{font-size:11.5px}
+  .src{font-size:13px}
 }
 
 /* ── print ── */
@@ -727,7 +713,7 @@ td .t-bronze{color:var(--bronze)}
     </div>
     <div class="card warn" style="margin-top:36px;--i:4" data-reveal >
       <h3 style="color:var(--warn)">Obrigatório no processo de decisão</h3>
-      <p style="font-size:16.5px;line-height:1.6">“O cenário regulatório encontra-se em disputa judicial e deve ser validado com assessoria jurídica e pelos respectivos conselhos profissionais antes da definição do escopo assistencial.”</p>
+      <p style="font-size:18.5px;line-height:1.65">“O cenário regulatório encontra-se em disputa judicial e deve ser validado com assessoria jurídica e pelos respectivos conselhos profissionais antes da definição do escopo assistencial.”</p>
     </div>
     <div class="src" data-reveal style="--i:5"><b>Fontes:</b> TRF1 — decisão de 20/08/2026; noticiada por Metrópoles, Folha MS, Plox e Revis (ago/2026). <b>Regra:</b> a antiga regulamentação do CFO não é apresentada como situação jurídica definitiva.</div>
   </div>
@@ -858,7 +844,7 @@ td .t-bronze{color:var(--bronze)}
       <div class="node">Odonto</div><span class="arr">→</span>
       <div class="node">Facial</div><span class="arr">→</span>
       <div class="node">Capilar</div>
-      <span style="margin:0 8px;color:var(--muted-2);font-size:12px;letter-spacing:.14em;text-transform:uppercase">e</span>
+      <span style="margin:0 8px;color:var(--muted-2);font-size:14px;letter-spacing:.14em;text-transform:uppercase">e</span>
       <div class="node">Capilar</div><span class="arr">→</span>
       <div class="node gold">Transplante</div><span class="arr">→</span>
       <div class="node">Manutenção</div>
@@ -866,12 +852,12 @@ td .t-bronze{color:var(--bronze)}
     <div class="card" style="margin-top:30px;--i:5" data-reveal >
       <h3>O mecanismo econômico — sem números inventados</h3>
       <div class="flow" style="margin-top:20px">
-        <div class="node" style="font-size:13px">Aquisição</div><span class="arr">→</span>
-        <div class="node" style="font-size:13px">Avaliação</div><span class="arr">→</span>
-        <div class="node" style="font-size:13px">Conversão</div><span class="arr">→</span>
-        <div class="node" style="font-size:13px">Recorrência</div><span class="arr">→</span>
-        <div class="node" style="font-size:13px">Cross-sell</div><span class="arr">→</span>
-        <div class="node" style="font-size:13px;color:var(--gold-bright);border-color:rgba(201,162,75,.5)">Indicação</div>
+        <div class="node" style="font-size:15px">Aquisição</div><span class="arr">→</span>
+        <div class="node" style="font-size:15px">Avaliação</div><span class="arr">→</span>
+        <div class="node" style="font-size:15px">Conversão</div><span class="arr">→</span>
+        <div class="node" style="font-size:15px">Recorrência</div><span class="arr">→</span>
+        <div class="node" style="font-size:15px">Cross-sell</div><span class="arr">→</span>
+        <div class="node" style="font-size:15px;color:var(--gold-bright);border-color:rgba(201,162,75,.5)">Indicação</div>
       </div>
       <div class="grid3" style="margin-top:26px">
         <div><p><b style="color:var(--gold-bright)">Recorrência</b><br>Facial + manutenção</p></div>
@@ -990,7 +976,7 @@ td .t-bronze{color:var(--bronze)}
       </table>
     </div>
     <div class="card" style="margin-top:22px;border-style:dashed;--i:4" data-reveal >
-      <p style="font-size:15.5px">Nenhum player identificado cobre <b>as três verticais com infraestrutura cirúrgica própria</b>. Isso é fragmentação observável — não “oceano azul”. Trata-se de <b style="color:var(--gold-bright)">hipótese de oportunidade a ser validada</b>.</p>
+      <p style="font-size:17.5px">Nenhum player identificado cobre <b>as três verticais com infraestrutura cirúrgica própria</b>. Isso é fragmentação observável — não “oceano azul”. Trata-se de <b style="color:var(--gold-bright)">hipótese de oportunidade a ser validada</b>.</p>
     </div>
     <div class="src" data-reveal style="--i:5"><b>Legenda:</b> ● oferta publicada · ◐ oferta parcial/indireta · — sem evidência pública. *Infraestrutura cirúrgica própria = estrutura declarada publicamente; “—/◐” indica ausência de declaração ou estrutura associada a terceiros.</div>
   </div>
@@ -1009,48 +995,10 @@ td .t-bronze{color:var(--bronze)}
   </div>
 </section>
 
-<!-- ══════════ 23 · SABEMOS × NÃO SABEMOS ══════════ -->
+<!-- ══════════ 23 · PRÓXIMOS PASSOS ══════════ -->
 <section class="slide" id="s23">
   <div class="inner">
-    <div class="kicker" data-reveal><span class="num">23 — Transparência</span> O que sabemos × o que não sabemos</div>
-    <h2 class="title" data-reveal style="--i:1">Rigor é <em>reputação.</em></h2>
-    <div class="duocol">
-      <div class="col" data-reveal style="--i:2">
-        <div class="col-h"><span class="sq"></span><h3>Confirmado</h3></div>
-        <ul>
-          <li>População, área e densidade — IBGE</li>
-          <li>Território regional — PDR-BA 2025</li>
-          <li>Concorrentes identificados com canais oficiais</li>
-          <li>Serviços publicados por cada player</li>
-          <li>Endereços e contatos públicos</li>
-          <li>Profissionais publicamente associados</li>
-          <li>Regulamentação encontrada + decisão TRF1 (20/08/2026)</li>
-        </ul>
-      </div>
-      <div class="col no" data-reveal style="--i:3">
-        <div class="col-h"><span class="sq"></span><h3>Não disponível</h3></div>
-        <ul>
-          <li>Faturamento dos concorrentes</li>
-          <li>Market share e participação</li>
-          <li>Número real de pacientes e procedimentos</li>
-          <li>CAC, margem e lucratividade</li>
-          <li>Ticket médio não publicado</li>
-          <li>Ocupação de salas e agenda</li>
-          <li>Posicionamento de preço auditável</li>
-        </ul>
-      </div>
-    </div>
-    <div class="card" style="margin-top:22px;border-style:dashed;--i:4" data-reveal >
-      <p style="font-size:15.5px;text-align:center">“Ausência de dado público não será convertida em estimativa apresentada como fato.”</p>
-    </div>
-    <div class="src" data-reveal style="--i:5"><b>Legenda permanente do estudo:</b> <span class="tag">Dado</span> fonte pública verificável · <span class="tag">Evidência</span> informação primária do mercado · <span class="tag">Análise</span> interpretação estratégica · <span class="tag" style="border-style:dashed">Hipótese</span> a validar · <span class="tag" style="border-style:dashed">N/D</span> sem fonte confiável.</div>
-  </div>
-</section>
-
-<!-- ══════════ 24 · PRÓXIMOS PASSOS ══════════ -->
-<section class="slide" id="s24">
-  <div class="inner">
-    <div class="kicker" data-reveal><span class="num">24 — Decisão</span> Próximos passos</div>
+    <div class="kicker" data-reveal><span class="num">23 — Decisão</span> Próximos passos</div>
     <h2 class="title" data-reveal style="--i:1">Da hipótese à <em>decisão.</em></h2>
     <div class="grid3" style="margin-top:34px">
       <div class="card" data-reveal style="--i:2">
@@ -1071,37 +1019,37 @@ td .t-bronze{color:var(--bronze)}
     </div>
     <div class="card" style="margin-top:18px;--i:5" data-reveal >
       <h3 style="font-family:var(--serif);font-size:clamp(20px,2vw,28px)">Conclusão para o investidor</h3>
-      <p style="font-size:16.5px;line-height:1.65">O território apresenta características que <b style="color:var(--gold-bright)">justificam investigação aprofundada da oportunidade</b>: escala populacional própria, papel regional institucionalizado, concentração urbana, presença de demanda estética, concorrência fragmentada, possibilidade de integração e estrutura cirúrgica como elemento diferenciador — com necessidade de validação regulatória. <em>Este estudo não conclui viabilidade: ele fundamenta o próximo passo.</em></p>
+      <p style="font-size:18.5px;line-height:1.7">O território apresenta características que <b style="color:var(--gold-bright)">justificam investigação aprofundada da oportunidade</b>: escala populacional própria, papel regional institucionalizado, concentração urbana, presença de demanda estética, concorrência fragmentada, possibilidade de integração e estrutura cirúrgica como elemento diferenciador — com necessidade de validação regulatória. <em>Este estudo não conclui viabilidade: ele fundamenta o próximo passo.</em></p>
     </div>
   </div>
 </section>
 
-<!-- ══════════ 25 · ENCERRAMENTO ══════════ -->
-<section class="slide" id="s25">
+<!-- ══════════ 24 · ENCERRAMENTO ══════════ -->
+<section class="slide" id="s24">
   <div class="hero-bg"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=2000&auto=format&fit=crop" alt=""><div class="mesh"></div></div>
   <div class="inner">
-    <div class="kicker" data-reveal><span class="num">25 — Encerramento</span></div>
+    <div class="kicker" data-reveal><span class="num">24 — Encerramento</span></div>
     <h1 class="display" style="font-size:clamp(38px,5.6vw,84px);--i:1" data-reveal >Feira de Santana.<br><em>Dados antes da decisão.</em></h1>
     <div class="grid3" style="margin-top:44px;max-width:1040px">
       <div data-reveal style="--i:2">
-        <div class="idx" style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Território</div>
-        <p style="font-size:16.5px;color:var(--ink-soft);font-weight:300">660.806 habitantes (IBGE 2025) e influência regional institucionalizada — escala própria, fora da sombra da capital.</p>
+        <div class="idx" style="font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Território</div>
+        <p style="font-size:18.5px;color:var(--ink-soft);font-weight:300">660.806 habitantes (IBGE 2025) e influência regional institucionalizada — escala própria, fora da sombra da capital.</p>
       </div>
       <div data-reveal style="--i:3">
-        <div class="idx" style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Mercado</div>
-        <p style="font-size:16.5px;color:var(--ink-soft);font-weight:300">Players estabelecidos por vertical — sem integração completa das três frentes com infraestrutura cirúrgica própria.</p>
+        <div class="idx" style="font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Mercado</div>
+        <p style="font-size:18.5px;color:var(--ink-soft);font-weight:300">Players estabelecidos por vertical — sem integração completa das três frentes com infraestrutura cirúrgica própria.</p>
       </div>
       <div data-reveal style="--i:4">
-        <div class="idx" style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Oportunidade</div>
-        <p style="font-size:16.5px;color:var(--ink-soft);font-weight:300">Hipótese de integração em jornada única — a validar em campo, no jurídico e na modelagem.</p>
+        <div class="idx" style="font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Oportunidade</div>
+        <p style="font-size:18.5px;color:var(--ink-soft);font-weight:300">Hipótese de integração em jornada única — a validar em campo, no jurídico e na modelagem.</p>
       </div>
     </div>
     <div class="card" style="margin-top:36px;display:inline-block;border-color:rgba(201,162,75,.4);--i:5" data-reveal >
-      <p style="font-size:17px"><b style="color:var(--gold-bright)">Próximo passo:</b> validação de campo e modelagem econômico-operacional.</p>
+      <p style="font-size:19px"><b style="color:var(--gold-bright)">Próximo passo:</b> validação de campo e modelagem econômico-operacional.</p>
     </div>
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;margin-top:40px;--i:6" data-reveal >
       <img src="data:image/webp;base64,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" alt="BIZZ.IA" style="height:36px;filter:drop-shadow(0 0 16px rgba(201,162,75,.3))">
-      <span style="font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)">Inteligência estratégica aplicada à saúde</span>
+      <span style="font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)">Inteligência estratégica aplicada à saúde</span>
     </div>
     <div class="src" style="max-width:880px;--i:7" data-reveal >Este estudo utiliza fontes públicas, oficiais e primárias disponíveis até agosto de 2026. Dados não encontrados ou não verificáveis não foram preenchidos por estimativas arbitrárias. Informações sobre concorrentes representam evidências públicas identificadas e não constituem auditoria financeira, societária ou operacional dessas empresas. Questões regulatórias devem ser submetidas à validação jurídica, sanitária e dos respectivos conselhos profissionais antes da implementação de qualquer procedimento.</div>
   </div>
